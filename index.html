@@ -166,6 +166,13 @@ section h2 {
   font-weight: 500;
 }
 .project .github-link:hover { text-decoration: underline; }
+.project .links { display: flex; flex-wrap: wrap; gap: 18px; }
+.web-icon {
+  width: 16px; height: 16px;
+  display: inline-block;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232e75b6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M2 12h20'/%3E%3Cpath d='M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z'/%3E%3C/svg%3E");
+  background-size: contain;
+}
 .gh-icon {
   width: 16px; height: 16px;
   display: inline-block;
@@ -355,6 +362,44 @@ footer {
       <span class="tag">Safety</span>
     </div>
     <a class="github-link" href="https://github.com/Crazywy1990/jobpilot" target="_blank"><span class="gh-icon"></span> View on GitHub</a>
+  </div>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>AllTen — Full-Stack AI Recommendation App</h3>
+      <span class="date">2026</span>
+    </div>
+    <p>Live nail-design discovery app (Next.js/TypeScript, FastAPI, Postgres). The recommendation engine serves a varied 8-look set per user using maximal marginal relevance (λ = 0.7) with per-color and per-finish caps; save, reject and "too bold" feedback update the profile, and every served set is logged by slot and position. Weekly GitHub Actions pipelines turn YouTube and RSS signals into sourced, dated trend stats; a vision model reviews each AI-generated photo, and new looks ship only on human PR approval. 33 tests in CI.</p>
+    <div class="tags">
+      <span class="tag">Recommender Systems</span>
+      <span class="tag">MMR</span>
+      <span class="tag">Next.js</span>
+      <span class="tag">FastAPI</span>
+      <span class="tag">Postgres</span>
+      <span class="tag">Human-in-the-Loop</span>
+      <span class="tag">CI/CD</span>
+    </div>
+    <div class="links">
+      <a class="github-link" href="https://alltennails.com" target="_blank"><span class="web-icon"></span> Live site</a>
+      <a class="github-link" href="https://github.com/Crazywy1990/nail-trend-app" target="_blank"><span class="gh-icon"></span> View on GitHub</a>
+    </div>
+  </div>
+
+  <div class="project">
+    <div class="project-head">
+      <h3>Invoice Toolkit — Automated Monthly Billing Packages</h3>
+      <span class="date">2026</span>
+    </div>
+    <p>Local web app I built and use monthly as project manager of a municipal design project, turning a multi-hour billing package into minutes. It fills the client's Excel invoice form and the firm's Word progress report through Excel/Word automation (macOS and Windows), carries prior billings forward, reconciles subconsultant invoices (PDF parsing for text invoices, guided entry for scans), and merges everything into one submittal PDF. Guardrails block overbilling, overlapping periods and amount mismatches, re-verify dates in the rendered files, and enforce a draft → approve workflow with full invoice history.</p>
+    <div class="tags">
+      <span class="tag">Workflow Automation</span>
+      <span class="tag">Python</span>
+      <span class="tag">Flask</span>
+      <span class="tag">Office Automation</span>
+      <span class="tag">PDF Processing</span>
+      <span class="tag">Validation</span>
+    </div>
+    <a class="github-link" href="https://github.com/Crazywy1990/invoice-toolkit" target="_blank"><span class="gh-icon"></span> View on GitHub</a>
   </div>
 
   <div class="project">
